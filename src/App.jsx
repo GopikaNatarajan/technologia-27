@@ -65,14 +65,14 @@ const STUDENT_COORDINATORS = [
   },
   {
     id: 4,
-    name: 'Althaf Faizal',
-    designation: 'S2 BCA',
-    phone: '+91-99610-66921',
+    name: 'Alsaf C Muhammed',
+    designation: 'S4 BCA',
+    phone: '+91-95441-51329',
     highlighted: false
   },
   {
     id: 5,
-    name: 'JOBSON BABU',
+    name: 'Jobson Babu',
     designation: 'S2 BCA',
     phone: '+91-79092-93120',
     highlighted: false
@@ -107,48 +107,20 @@ const STUDENT_COORDINATORS = [
   },
   {
     id: 10,
-    name: 'Ashid Ashraf',
-    designation: 'S2 BCA',
-    phone: '+91-99610-66921',
-    highlighted: false
-  },
-  {
-    id: 11,
-    name: 'Ziya Shejeer',
-    designation: 'S6 BCA',
-    phone: '+91-97464-72043',
-    highlighted: false
-  },
-  {
-    id: 12,
-    name: 'Gadha Sunil',
-    designation: 'S6 BCA',
-    phone: '+91-73067-23384',
-    highlighted: false
-  },
-  {
-    id: 13,
-    name: 'Jobson Babu',
-    designation: 'S2 BCA',
-    phone: '+91 75111 66980',
-    highlighted: false
-  },
-  {
-    id: 14,
     name: 'Devikrishna K Devidasan',
     designation: 'S4 BCA',
     phone: '+91-89212-49709',
     highlighted: false
   },
   {
-    id: 15,
+    id: 11,
     name: 'Bettimol K J',
     designation: 'S2 BCA',
     phone: '+91-70126-81269',
     highlighted: false
   },
   {
-    id: 16,
+    id: 12,
     name: 'Sishan Noushad',
     designation: 'S6 BCA',
     phone: '+91-79943-78210',
@@ -266,7 +238,7 @@ const INITIAL_EVENTS = [
     teamSize: 'Individual (1v1)',
     formUrl: REGISTRATION_FORM_URL,
     description: 'Drop in, gear up, and survive. Intercollegiate squad showdown for the ultimate chicken dinner.',
-    coordinator: 'Ashid Ashraf (+91 99610 66921)',
+    coordinator: 'Alsaf C Muhammed (+91 95441 51325)',
     icon: Trophy,
     accent: 'from-amber-500 to-orange-600',
     image: 'https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=800&q=80',
@@ -287,7 +259,7 @@ const INITIAL_EVENTS = [
     teamSize: 'Individual',
     formUrl: REGISTRATION_FORM_URL,
     description: '📸 Theme: LITTLE THINGS, BIG STORIES. Capture the beauty hidden in the smallest details. Turn ordinary moments into extraordinary stories through your lens.',
-    coordinator: 'Ziya Shejeer (+91 97464 72043)',
+    coordinator: 'Jobson Babu (+91 75111 66980)',
     icon: Camera,
     accent: 'from-sky-400 to-cyan-600',
     image: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80',
@@ -308,7 +280,7 @@ const INITIAL_EVENTS = [
     teamSize: '2 Members',
     formUrl: REGISTRATION_FORM_URL,
     description: 'Transform faces into futuristic cybernetic art, neon circuits, and sci-fi concepts.',
-    coordinator: 'Gadha Sunil (+91 73067 23384)',
+    coordinator: 'S Nabila (+91 88486 38552)',
     icon: Palette,
     accent: 'from-fuchsia-500 to-purple-600',
     image: 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80',
@@ -321,26 +293,6 @@ const INITIAL_EVENTS = [
   },
   {
     id: 9,
-    name: 'DESIGNVERSE',
-    category: 'Technical',
-    fee: '₹100 / Person',
-    prize: '1st: ₹1,500',
-    teamSize: 'Individual',
-    formUrl: REGISTRATION_FORM_URL,
-    description: 'Design and code a stunning, responsive web interface from scratch based on a surprise prompt.',
-    coordinator: 'Jobson Babu (+91 75111-66980)',
-    icon: Code2,
-    accent: 'from-cyan-400 to-teal-500',
-    image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80',
-    rules: [
-      'Individual participation only. Duration: 2 hours.',
-      'Participants can use Figma, Canva, Adobe Express, and other approved design applications.',
-      'Pre-designed templates and ready-made projects are not allowed. Designs must be created from scratch.',
-      'The design topic will be announced at the beginning of the competition.'
-    ]
-  },
-  {
-    id: 10,
     name: 'DANCE DECODE',
     category: 'Non-Technical',
     fee: '₹500 / Person',
@@ -362,7 +314,7 @@ const INITIAL_EVENTS = [
     ]
   },
   {
-    id: 11,
+    id: 10,
     name: 'GUESS THE GLYPH',
     category: 'Fun & Logic',
     fee: '₹100 / Team',
@@ -379,27 +331,6 @@ const INITIAL_EVENTS = [
       'Participants must identify the correct word, phrase, movie or object represented by the given emojis/symbols.',
       'Each question must be answered within the allotted time.',
       'Points will be awarded for each correct answer. The participant with the highest score will be declared the winner.'
-    ]
-  },
-  {
-    id: 12,
-    name: 'EMOJI ENIGMA',
-    category: 'Fun & Logic',
-    fee: '₹100 / Person',
-    prize: '1st: ₹800',
-    teamSize: '2 Members',
-    formUrl: REGISTRATION_FORM_URL,
-    description: 'Decode the emojis, connect the clues, and guess the hidden movies, apps, brands and technology-related words. A fun challenge of teamwork and quick thinking!',
-    coordinator: 'S Nabila (+91 88486 38552)',
-    icon: Puzzle,
-    accent: 'from-cyan-500 to-blue-600',
-    image: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80',
-    rules: [
-      'Each team must consist of exactly 2 members.',
-      'Participants must identify the correct movie, app, brand or technology term represented by the given emojis.',
-      'Each question must be answered within the allotted time.',
-      'Points will be awarded for every correct answer. The team with the highest score will be declared the winner.',
-      'The decision of the judges will be final and binding.'
     ]
   }
 ];
@@ -419,7 +350,7 @@ const INITIAL_SCHEDULE = {
     {
       id: 102,
       time: '11:30 AM',
-      title: 'Guest Session',
+      title: 'Guest Session - TECH TALK',
       venue: 'Arafa Auditorium',
       category: 'Session'
     },
@@ -433,7 +364,7 @@ const INITIAL_SCHEDULE = {
     {
       id: 104,
       time: '01:15 PM',
-      title: 'SYNAPSE STORM (Prelims)',
+      title: 'SYNAPSE STORM',
       venue: 'Classroom – 2nd Floor',
       category: 'Technical'
     },
@@ -450,13 +381,6 @@ const INITIAL_SCHEDULE = {
       title: 'DANCE DECODE',
       venue: 'Arafa Auditorium',
       category: 'Cultural'
-    },
-    {
-      id: 107,
-      time: '02:30 PM',
-      title: 'DESIGNVERSE',
-      venue: 'Computer Lab – Basement',
-      category: 'Creative'
     }
   ],
   day2: [
@@ -490,20 +414,13 @@ const INITIAL_SCHEDULE = {
     },
     {
       id: 205,
-      time: '11:45 AM',
-      title: 'PUZZLE PROTOCOL',
-      venue: 'Computer Lab Basement',
-      category: 'Technical'
-    },
-    {
-      id: 206,
       time: '12:00 PM',
       title: 'Lunch Break',
       venue: 'Campus Food Court',
       category: 'Break'
     },
     {
-      id: 207,
+      id: 206,
       time: '01:00 PM',
       title: 'BATTLEGROUND BLITZ',
       venue: 'Gaming Arena',
@@ -1067,7 +984,7 @@ export default function App() {
           <div className="max-w-5xl mx-auto text-center">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-cyan-400/30 bg-cyan-500/10 text-cyan-300 text-xs font-mono-tech tracking-widest mb-6">
               <Zap className="w-3.5 h-3.5" />
-              <span>JAN 21 & 22, 2027 • TWO-DAY INTERCOLLEGIATE FEST</span>
+              <span>JAN 20 & 21, 2027 • TWO-DAY INTERCOLLEGIATE FEST</span>
             </div>
 
             <h1 className="font-orbitron font-black text-4xl sm:text-6xl lg:text-8xl tracking-tight leading-tight bg-gradient-to-r from-cyan-300 via-blue-400 to-purple-500 bg-clip-text text-transparent animate-glow">
@@ -1285,7 +1202,7 @@ export default function App() {
                     : 'bg-white/5 border-white/10 text-slate-400 hover:text-white'
                 }`}
               >
-                DAY 1 • JAN 21
+                DAY 1 • JAN 20
               </button>
               <button
                 onClick={() => setActiveDay('day2')}
@@ -1295,7 +1212,7 @@ export default function App() {
                     : 'bg-white/5 border-white/10 text-slate-400 hover:text-white'
                 }`}
               >
-                DAY 2 • JAN 22
+                DAY 2 • JAN 21
               </button>
             </div>
           </div>
@@ -1378,7 +1295,7 @@ export default function App() {
           {/* Staff Coordinators */}
           <div className="mb-12">
             <h3 className="font-orbitron text-sm sm:text-base font-bold text-cyan-300 tracking-wider uppercase mb-5 flex items-center gap-2">
-              <Users className="w-4 h-4" /> Staff Coordinators & HoD
+              <Users className="w-4 h-4" /> Staff Coordinators 
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
               {STAFF_COORDINATORS.map(staff => (
@@ -1538,19 +1455,90 @@ export default function App() {
       {/* ==========================================
           FOOTER
       ========================================== */}
-      <footer className="relative z-10 border-t border-white/10 bg-slate-950/80 py-10 px-4 text-center">
-        <div className="flex justify-center mb-3">
-          <img
-            src="/logo.png"
-            alt="TECHNOLOGIA’27 Logo"
-            className="w-12 h-12 rounded-xl object-cover border border-cyan-400/30 shadow-[0_0_20px_rgba(34,211,238,0.25)]"
-          />
-        </div>
+      <footer className="relative z-10 border-t border-white/10 bg-slate-950/80 py-10 px-4 text-center"> 
+        {/* Venue Map Section */}
+<section
+  style={{
+    maxWidth: "800px",
+    margin: "2rem auto",
+    padding: "16px",
+    background: "#0a0a12",
+    border: "1px solid rgba(124, 58, 237, 0.35)",
+    borderRadius: "16px",
+  }}
+>
+  <h3
+    style={{
+      color: "#ffffff",
+      marginBottom: "12px",
+      textAlign: "center",
+      fontSize: "1.1rem",
+      letterSpacing: "0.05em",
+    }}
+  >
+    VENUE LOCATION
+  </h3>
+
+  <div
+    style={{
+      position: "relative",
+      width: "100%",
+      paddingBottom: "56.25%",
+      height: 0,
+      overflow: "hidden",
+      borderRadius: "12px",
+    }}
+  >
+    <iframe
+      title="Arafa College of Arts and Science Location"
+      src="https://maps.google.com/maps?q=Arafa+College+of+Arts+and+Science,+Pezhakkappilly,+Muvattupuzha,+Kerala+686673&t=&z=15&ie=UTF8&iwloc=&output=embed"
+      style={{
+        position: "absolute",
+        top: 0,
+        left: 0,
+        width: "100%",
+        height: "100%",
+        border: 0,
+        filter: "invert(90%) hue-rotate(180deg) contrast(95%)",
+      }}
+      loading="lazy"
+      allowFullScreen
+      referrerPolicy="no-referrer-when-downgrade"
+    />
+  </div>
+
+  <div
+    style={{
+      marginTop: "12px",
+      display: "flex",
+      justifyContent: "space-between",
+      alignItems: "center",
+      flexWrap: "wrap",
+      gap: "8px",
+      color: "#e2e8f0",
+      fontSize: "0.9rem",
+    }}
+  >
+    <span>Arafa College of Arts and Science, Pezhakkappilly, Muvattupuzha</span>
+    <a
+      href="https://www.google.com/maps/search/?api=1&query=Arafa+College+of+Arts+and+Science,+Pezhakkappilly,+Muvattupuzha,+Kerala+686673"
+      target="_blank"
+      rel="noopener noreferrer"
+      style={{
+        color: "#818cf8",
+        textDecoration: "none",
+        fontWeight: 600,
+      }}
+    >
+      Open in Google Maps →
+    </a>
+  </div>
+</section>
         <h3 className="font-orbitron text-lg font-black bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">
           TECHNOLOGIA’27
         </h3>
         <p className="text-xs font-mono-tech tracking-widest text-slate-400 mt-1">
-          CODE. CREATE. CONQUER. • JAN 21 & 22, 2027
+          CODE. CREATE. CONQUER. • JAN 20 & 21, 2027
         </p>
         <p className="text-[11px] text-slate-500 mt-4">
           © 2027 Department of Computer Applications, Arafa College of Arts & Science. All Rights Reserved.
